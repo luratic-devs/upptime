@@ -4,19 +4,19 @@
     "url": "https://datola.es",
     "icon": "https://icons.duckduckgo.com/ip3/datola.es.ico",
     "slug": "datola",
-    "status": "up",
-    "uptime": "99.26%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "99.27%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "96.85%",
+    "uptimeYear": "96.92%",
     "time": 2259,
     "timeDay": 3267,
     "timeWeek": 3339,
-    "timeMonth": 4433,
+    "timeMonth": 4485,
     "timeYear": 2287,
     "dailyMinutesDown": {
-      "2026-06-07": 553,
+      "2026-06-07": 213,
       "2026-06-09": 282,
       "2026-06-08": 6,
       "2026-06-10": 376,
@@ -65,7 +65,8 @@
       "2026-09-07": 1429,
       "2026-09-06": 61,
       "2026-09-08": 926,
-      "2026-10-11": 257
+      "2026-10-11": 257,
+      "2026-12-20": 0
     }
   },
   {
@@ -82,7 +83,7 @@
     "time": 626,
     "timeDay": 486,
     "timeWeek": 625,
-    "timeMonth": 971,
+    "timeMonth": 963,
     "timeYear": 630,
     "dailyMinutesDown": {
       "2026-02-03": 27
@@ -102,7 +103,7 @@
     "time": 474,
     "timeDay": 628,
     "timeWeek": 584,
-    "timeMonth": 651,
+    "timeMonth": 650,
     "timeYear": 466,
     "dailyMinutesDown": {
       "2026-02-03": 27
@@ -122,7 +123,7 @@
     "time": 473,
     "timeDay": 602,
     "timeWeek": 452,
-    "timeMonth": 492,
+    "timeMonth": 487,
     "timeYear": 480,
     "dailyMinutesDown": {
       "2026-01-10": 25,
@@ -208,7 +209,7 @@
     "time": 1198,
     "timeDay": 1311,
     "timeWeek": 1241,
-    "timeMonth": 1257,
+    "timeMonth": 1246,
     "timeYear": 1232,
     "dailyMinutesDown": {
       "2025-12-22": 39,
@@ -233,7 +234,7 @@
     "time": 532,
     "timeDay": 549,
     "timeWeek": 501,
-    "timeMonth": 538,
+    "timeMonth": 531,
     "timeYear": 561,
     "dailyMinutesDown": {
       "2026-09-03": 289
@@ -253,7 +254,7 @@
     "time": 548,
     "timeDay": 621,
     "timeWeek": 454,
-    "timeMonth": 478,
+    "timeMonth": 477,
     "timeYear": 593,
     "dailyMinutesDown": {
       "2026-01-04": 16,
